@@ -1,6 +1,3 @@
-{"t": 1795564277, "c": "Trace3", "title": "Vice President, Total Experience", "why": "excluded:vice president"}
-{"t": 1795565451, "c": "Okta", "title": "Senior Software Engineer, Actions  (Auth0)", "why": "excluded:engineer"}
-{"t": 1795566895, "c": "ClickUp", "title": "Senior Technical Account Manager (EMEA)", "why": "excluded:technical account"}
 {"t": 1795567171, "c": "Weave", "title": "Event & Field Marketing Manager", "why": "excluded:marketing"}
 {"t": 1795567447, "c": "Qualtrics", "title": "Senior Analyst, Marketing Operations", "why": "excluded:marketing"}
 {"t": 1795567447, "c": "Salesforce", "title": "Senior/Lead Full Stack Engineer - MeshMesh", "why": "excluded:engineer"}
@@ -401,3 +398,19 @@
 {"t": 1796006373, "c": "Xero", "title": "Principal Engineer - Payments Products & Experiences", "why": "excluded:engineer"}
 {"t": 1796006373, "c": "Workday", "title": "Sr AI Engineer - Evisort AI", "why": "excluded:engineer"}
 {"t": 1796006373, "c": "Salesforce", "title": "Machine Learning Engineer - MTS", "why": "excluded:engineer"}
+{"t": 1796018989, "c": "New Relic", "title": "Software Engineer 2", "why": "excluded:engineer"}
+{"t": 1796018989, "c": "OneTrust", "title": "Senior Staff Software Engineer", "why": "excluded:engineer"}
+{"t": 1796018989, "c": "Yext", "title": "Associate Demo Engineer", "why": "excluded:engineer"}
+{"t": 1796018989, "c": "Vercel", "title": "Security Software Engineer, Detection & Response", "why": "excluded:engineer"}
+{"t": 1796018989, "c": "Elastic", "title": "Senior Software Engineer - Builder Experience - Platform Engineering Productivity", "why": "excluded:engineer"}
+{"t": 1796018989, "c": "Xero", "title": "Senior Product Manager", "why": "excluded:product manager"}
+{"t": 1796018989, "c": "Workday", "title": "Principal/Senior Service Executive", "why": "excluded:principal"}
+{"t": 1796018989, "c": "Workday", "title": "Software Engineer III/Senior Software Engineer (Full Stack)", "why": "excluded:engineer"}
+{"t": 1796018989, "c": "Workday", "title": "Software Development Engineer - Agent Factory", "why": "excluded:engineer"}
+{"t": 1796018989, "c": "Workday", "title": "Software Development Engineer - US Federal", "why": "excluded:engineer"}
+{"t": 1796018989, "c": "Workday", "title": "Sr Software Development Engineer VNDLY", "why": "excluded:engineer"}
+{"t": 1796018989, "c": "Thermo Fisher", "title": "Director/General Manager Ultra Low Temperature Freezer", "why": "excluded:director"}
+{"t": 1796018989, "c": "Thermo Fisher", "title": "Lead Customer Care Engineer", "why": "excluded:engineer"}
+{"t": 1796018989, "c": "Thermo Fisher", "title": "Application Scientist / Senior Application Scientist - Biopharma & Omics", "why": "excluded:scientist"}
+{"t": 1796018989, "c": "Salesforce", "title": "Software Engineering, MTS (Backend)", "why": "excluded:engineer"}
+{"t": 1796018989, "c": "Salesforce", "title": "Cloud Account Executive - Marketing cloud, BFSI", "why": "excluded:marketing"}
