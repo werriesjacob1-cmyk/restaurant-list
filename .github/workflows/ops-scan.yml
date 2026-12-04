@@ -1,0 +1,29 @@
+name: ops-scan
+on:
+  workflow_dispatch:
+    inputs:
+      days:
+        description: "Age window in days"
+        required: true
+        type: number
+        default: 30
+permissions:
+  contents: read
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Run ops-lane scan
+        run: python ops_scan.py --days "${{ inputs.days }}" --output ops_results.json
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: ops-results
+          path: ops_results.json
+          if-no-files-found: warn
+          retention-days: 2
