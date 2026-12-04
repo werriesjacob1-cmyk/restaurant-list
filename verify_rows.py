@@ -83,6 +83,8 @@ def check(row):
         for m in re.finditer(r"(bachelor|degree|saturday|weekend|\$\s?\d|salary|base pay|commission|on.target|travel|cold.call|salesforce|outreach|hybrid|in.office|office)", text, re.I):
             s0 = max(0, m.start() - 80)
             print("VX|%s|%s" % (row["company"], text[s0:m.end() + 110].replace("\n", " ")))
+    if "--dump" in sys.argv:
+        print("VD|%s|%s" % (row["company"], re.sub(r"\s+", " ", text)[:7000]))
     return "VT2|%s|OPEN|%s|%s|base=%s|ote=%s|ad=%s|yrs=%s|chars=%d|%s|%s" % (
         row["company"], job["title"], job.get("location", "")[:40], rng("base"), rng("ote"), rng("ambiguous"),
         years(text), len(text), "; ".join(flags)[:240], job.get("url", ""))
