@@ -24,6 +24,7 @@ def check_url(page, row, url):
     if closed: verdict += "+CLOSED_TEXT:" + closed.group(0)[:40]
     if code >= 400: verdict += "+HTTP%d" % code
     if found and apply_btn and not closed and code < 400: verdict = "LIKELY_OPEN"
+    if row.get("dump"): print("VTD|%s|%s" % (row["company"], re.sub(r"\s+", " ", text)[:6500]), flush=True)
     return "VT3|%s|%s|%s|%s|final=%s|chars=%d" % (row["company"], verdict, row["title"], url, page.url[:120], len(text))
 
 def search(page, row):
