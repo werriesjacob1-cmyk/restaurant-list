@@ -1,47 +1,3 @@
-{"t": 1796310785, "c": "Snyk", "title": "Manager, GTM Systems Engineering", "why": "excluded:engineer"}
-{"t": 1796310785, "c": "Snyk", "title": "Senior Sales Development Representative (Japanese Speaking)", "why": "location: Australia - Sydney Office"}
-{"t": 1796310785, "c": "Snyk", "title": "Senior Software Engineer", "why": "excluded:engineer"}
-{"t": 1796310785, "c": "Snyk", "title": "Channel Solutions Engineer", "why": "excluded:engineer"}
-{"t": 1796310785, "c": "Zapier", "title": "Sr. Backend Engineer", "why": "excluded:engineer"}
-{"t": 1796310785, "c": "Silver Creek Transportation", "title": "The Mobile First Company - Senior/Staff Mobile Engineer", "why": "excluded:engineer"}
-{"t": 1796310785, "c": "When I Work", "title": "Director of Customer Success, When Choice", "why": "excluded:director"}
-{"t": 1796310785, "c": "WorkWave", "title": "VP, Growth Programs Marketing", "why": "excluded:marketing"}
-{"t": 1796310785, "c": "HighLevel", "title": "Software Development Engineer - Backend", "why": "excluded:engineer"}
-{"t": 1796310785, "c": "Veeva", "title": "Consultant - Master Data Management", "why": "excluded:data"}
-{"t": 1796310785, "c": "Veeva", "title": "Consultant - Master Data Management", "why": "excluded:data"}
-{"t": 1796310785, "c": "Veeva", "title": "Consultant - Master Data Management", "why": "excluded:data"}
-{"t": 1796310785, "c": "Veeva", "title": "HCP Access - Product Manager", "why": "excluded:product manager"}
-{"t": 1796310785, "c": "Veeva", "title": "Senior Product Manager - Medical Grants Management", "why": "excluded:product manager"}
-{"t": 1796310785, "c": "Veeva", "title": "Senior Product Manager - Medical Grants Management", "why": "excluded:product manager"}
-{"t": 1796310785, "c": "Veeva", "title": "Senior Product Manager - Medical Grants Management", "why": "excluded:product manager"}
-{"t": 1796310785, "c": "Veeva", "title": "Vice President/Director - Quality Strategy - CPG", "why": "excluded:director"}
-{"t": 1796310785, "c": "Coupa", "title": "Lead Software Engineer in Test (8+ years) - 11982", "why": "excluded:engineer"}
-{"t": 1796310785, "c": "Coupa", "title": "Sr. Software Engineer- Java with ReactJS (6-9 years) - 11860", "why": "excluded:engineer"}
-{"t": 1796310785, "c": "Entrata", "title": "Senior Cloud Security Engineer", "why": "excluded:engineer"}
-{"t": 1796310785, "c": "Entrata", "title": "Senior Cyber Defense Engineer", "why": "excluded:engineer"}
-{"t": 1796310785, "c": "Included Health", "title": "Sr. Accountant", "why": "excluded:accountant"}
-{"t": 1796310785, "c": "EnableComp", "title": "DRG Auditor (REMOTE)", "why": "excluded:audit"}
-{"t": 1796310785, "c": "Life Care Center of South Las Vegas", "title": "Marketing Strategist", "why": "excluded:marketing"}
-{"t": 1796310785, "c": "SmartRecruiters", "title": "Senior Engineering Operations Specialist (Delivery Coaching)", "why": "excluded:engineer"}
-{"t": 1796310785, "c": "Coursera", "title": "Sales Development Representative", "why": "pay below floor"}
-{"t": 1796373867, "c": "Fanatics Betting & Gaming", "title": "Principal Product Manager, Ecosystem", "why": "excluded:principal"}
-{"t": 1796373867, "c": "Fanatics Betting & Gaming", "title": "Software Engineer III - Backend/Kotlin (Remote)", "why": "excluded:engineer"}
-{"t": 1796373867, "c": "BILL", "title": "Senior Software Engineer - Frontend", "why": "excluded:engineer"}
-{"t": 1796373867, "c": "BILL", "title": "Staff Software Engineer - Card Issuing Platform", "why": "excluded:engineer"}
-{"t": 1796373867, "c": "Mercury", "title": "Art Director - Stories", "why": "excluded:director"}
-{"t": 1796373867, "c": "ZoomInfo", "title": "Senior DevOps Engineer", "why": "excluded:engineer"}
-{"t": 1796373867, "c": "Asana", "title": "Senior Security Technical Program Manager", "why": "excluded:security"}
-{"t": 1796373867, "c": "Asana", "title": "Senior Technical Program Manager, Security", "why": "excluded:security"}
-{"t": 1796373867, "c": "Smartsheet", "title": "Senior Corporate Counsel", "why": "excluded:counsel"}
-{"t": 1796373867, "c": "Figma", "title": "Director, Marketing (London, United Kingdom)", "why": "excluded:director"}
-{"t": 1796373867, "c": "Attentive", "title": "Director, Content & Communications", "why": "excluded:director"}
-{"t": 1796373867, "c": "Attentive", "title": "Senior Site Reliability Engineer", "why": "excluded:engineer"}
-{"t": 1796373867, "c": "Braze", "title": "Executive Assistant, Legal", "why": "excluded:legal"}
-{"t": 1796373867, "c": "Braze", "title": "Executive Assistant, Legal", "why": "excluded:legal"}
-{"t": 1796373867, "c": "Braze", "title": "Executive Assistant, Legal", "why": "excluded:legal"}
-{"t": 1796373867, "c": "Mixpanel", "title": "Senior Technical Program Manager, IT & Security ", "why": "excluded:security"}
-{"t": 1796373867, "c": "Pendo", "title": "Creative Director, Narrative", "why": "excluded:director"}
-{"t": 1796373867, "c": "LaunchDarkly", "title": "Senior Growth Marketing Analyst", "why": "excluded:marketing"}
 {"t": 1796373867, "c": "LaunchDarkly", "title": "Staff Engineer, Tech Admin", "why": "excluded:engineer"}
 {"t": 1796373867, "c": "PagerDuty", "title": "Senior Developer Marketing Specialist \u00a0", "why": "excluded:developer"}
 {"t": 1796373867, "c": "PagerDuty", "title": "Senior Software Engineer - Incident Communications & Status Page Team", "why": "excluded:engineer"}
@@ -442,3 +398,4 @@
 {"t": 1796455907, "c": "Salesforce", "title": "Senior Solution Architect", "why": "excluded:architect"}
 {"t": 1796455907, "c": "Salesforce", "title": "Principal Solution Engineer", "why": "excluded:engineer"}
 {"t": 1796455907, "c": "Salesforce", "title": "Salesforce Senior / Director Technical Architect, HLS / Life Sciences Cloud", "why": "excluded:director"}
+{"t": 1796502075, "c": "Workleap", "title": "Sales Development Representative - ShareGate", "why": "location: Canada - Remote"}
