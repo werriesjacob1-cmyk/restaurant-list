@@ -1,12 +1,3 @@
-{"t": 1796373867, "c": "Yext", "title": "Director, Enterprise Sales", "why": "excluded:director"}
-{"t": 1796373867, "c": "Zocdoc", "title": "Director, Partner Product Marketing", "why": "excluded:director"}
-{"t": 1796373867, "c": "Zocdoc", "title": "Senior Commercial Counsel", "why": "excluded:counsel"}
-{"t": 1796373867, "c": "Wrike", "title": "Lead HRBP Sales and Marketing", "why": "excluded:marketing"}
-{"t": 1796373867, "c": "Trustpilot", "title": "Payroll Implementation Project Manager", "why": "excluded:payroll"}
-{"t": 1796373867, "c": "Trustpilot", "title": "Payroll Implementation Project Manager", "why": "excluded:payroll"}
-{"t": 1796373867, "c": "Cresta", "title": "Sales Development Representative, Japan", "why": "location: Japan (Remote)"}
-{"t": 1796373867, "c": "Descript", "title": "Senior Campaign Marketing Manager ", "why": "excluded:marketing"}
-{"t": 1796373867, "c": "Healthie", "title": "Staff Engineer, Mobile", "why": "excluded:engineer"}
 {"t": 1796373867, "c": "Cohere Health", "title": "Accountant", "why": "excluded:accountant"}
 {"t": 1796373867, "c": "Cohere Health", "title": "Sr. Accountant", "why": "excluded:accountant"}
 {"t": 1796373867, "c": "Brex", "title": "Senior Solutions Architect", "why": "excluded:architect"}
@@ -407,3 +398,12 @@
 {"t": 1796610481, "c": "Nearmap", "title": "Regional Marketing Manager", "why": "excluded:marketing"}
 {"t": 1796610481, "c": "Nearmap", "title": "Principal Cloud Platform Engineer", "why": "excluded:engineer"}
 {"t": 1796610481, "c": "Nearmap", "title": "Financial Accountant", "why": "excluded:accountant"}
+{"t": 1796623963, "c": "New Relic", "title": "Senior QA Engineer - Financial Systems & Revenue Lifecycle", "why": "excluded:engineer"}
+{"t": 1796623963, "c": "Gusto", "title": "Senior Recruiter, Product + Data", "why": "excluded:data"}
+{"t": 1796623963, "c": "Gusto", "title": "Senior Recruiting Manager, Product/Design & Data", "why": "excluded:data"}
+{"t": 1796623963, "c": "Anaplan", "title": "Sales Development Representative - Japan", "why": "location: Tokyo, Japan"}
+{"t": 1796623963, "c": "Ping Identity", "title": "Staff Software Engineer", "why": "excluded:engineer"}
+{"t": 1796623963, "c": "Xero", "title": "Engineer - Infrastructure", "why": "excluded:engineer"}
+{"t": 1796623963, "c": "Entrata", "title": "Sr Corporate Security Engineer", "why": "excluded:engineer"}
+{"t": 1796623963, "c": "Nearmap", "title": "Payroll Officer", "why": "excluded:payroll"}
+{"t": 1796623963, "c": "Rippling", "title": "India Sales Leader - Global Payroll", "why": "excluded:payroll"}
