@@ -147,6 +147,10 @@
     [
       "pear-vc",
       "pear-vc"
+    ],
+    [
+      "quantcast",
+      "quantcast"
     ]
   ],
   "breezy": [
@@ -439,6 +443,14 @@
     [
       "paretocaptiveservicesllc",
       "paretocaptiveservicesllc"
+    ],
+    [
+      "honor",
+      "honor"
+    ],
+    [
+      "clickstop",
+      "clickstop"
     ]
   ],
   "lever": [
