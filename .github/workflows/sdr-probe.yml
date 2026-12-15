@@ -1,0 +1,20 @@
+name: sdr-probe
+on:
+  workflow_dispatch:
+    inputs:
+      names_file:
+        description: "JSON list of company names"
+        type: string
+        default: saas_names5.json
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python sdr_probe.py "${{ github.event.inputs.names_file }}"
