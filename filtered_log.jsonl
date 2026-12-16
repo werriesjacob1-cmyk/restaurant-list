@@ -1,213 +1,3 @@
-{"t": 1797047864, "c": "Greenhouse", "title": "Sales Engineer", "why": "excluded:engineer"}
-{"t": 1797047864, "c": "Greenhouse", "title": "Sales Engineer", "why": "excluded:engineer"}
-{"t": 1797047864, "c": "Datadog", "title": "Director, Enterprise Sales (France)", "why": "excluded:director"}
-{"t": 1797047864, "c": "Datadog", "title": "Director, Enterprise Sales (GCC)", "why": "excluded:director"}
-{"t": 1797047864, "c": "Datadog", "title": "Director, Enterprise Sales (Germany)", "why": "excluded:director"}
-{"t": 1797047864, "c": "Datadog", "title": "Director, Enterprise Sales (Italy)", "why": "excluded:director"}
-{"t": 1797047864, "c": "Datadog", "title": "Director, Enterprise Sales (Nordics)", "why": "excluded:director"}
-{"t": 1797047864, "c": "Datadog", "title": "Director, Enterprise Sales (Public Sector)", "why": "excluded:director"}
-{"t": 1797047864, "c": "Datadog", "title": "Director, Enterprise Sales (UKI)", "why": "excluded:director"}
-{"t": 1797047864, "c": "Datadog", "title": "Director, Enterprise Sales (UKI Public Sector)", "why": "excluded:director"}
-{"t": 1797047864, "c": "Datadog", "title": "Partner Solutions Architect (ASEAN - Mandarin-speaking)", "why": "excluded:architect"}
-{"t": 1797047864, "c": "Datadog", "title": "Principal Partner Manager - Channels (AMER GSI)", "why": "excluded:principal"}
-{"t": 1797047864, "c": "Datadog", "title": "Regional Vice President, Enterprise Sales (France)", "why": "excluded:vice president"}
-{"t": 1797047864, "c": "Datadog", "title": "Regional Vice President, Enterprise Sales (UKI)", "why": "excluded:vice president"}
-{"t": 1797047864, "c": "Datadog", "title": "Sales Development Representative (LATAM - Portuguese Speaking)", "why": "location: Denver, Colorado, USA"}
-{"t": 1797047864, "c": "Datadog", "title": "Senior Director, Mid Market Sales", "why": "excluded:director"}
-{"t": 1797047864, "c": "Datadog", "title": "Senior Manager, Systems & Technology - Global Safety & Security", "why": "excluded:security"}
-{"t": 1797047864, "c": "Datadog", "title": "Senior Sales Engineer - Key Accounts (Canada)", "why": "excluded:engineer"}
-{"t": 1797047864, "c": "Elastic", "title": "Customer Architect Observability ", "why": "excluded:architect"}
-{"t": 1797047864, "c": "Elastic", "title": "Principal Infrastructure Architect, Curriculum (Platform Engineering)", "why": "excluded:engineer"}
-{"t": 1797047864, "c": "Elastic", "title": "Senior Manager, Customer Architecture", "why": "excluded:architect"}
-{"t": 1797047864, "c": "Elastic", "title": "Senior Software Engineer - Search Engineering - Elasticsearch", "why": "excluded:engineer"}
-{"t": 1797047864, "c": "Elastic", "title": "Senior Solutions Architect", "why": "excluded:architect"}
-{"t": 1797047864, "c": "Elastic", "title": "Software Engineer II \u2013 Platform Observability & Analytics", "why": "excluded:engineer"}
-{"t": 1797047864, "c": "Elastic", "title": "Software Engineer II \u2013 Platform Observability & Analytics", "why": "excluded:engineer"}
-{"t": 1797047864, "c": "Elastic", "title": "Software Engineer II \u2013 Platform Observability & Analytics", "why": "excluded:engineer"}
-{"t": 1797047864, "c": "Elastic", "title": "Software Engineer II \u2013 Platform Observability & Analytics", "why": "excluded:engineer"}
-{"t": 1797047864, "c": "Elastic", "title": "Software Engineer II \u2013 Platform Observability & Analytics", "why": "excluded:engineer"}
-{"t": 1797047864, "c": "Elastic", "title": "Software Engineer II \u2013 Platform Observability & Analytics", "why": "excluded:engineer"}
-{"t": 1797047864, "c": "Honeycomb", "title": "Forward Deployed Engineer", "why": "excluded:engineer"}
-{"t": 1797047864, "c": "Veracode", "title": "Principal Account Manager ", "why": "excluded:principal"}
-{"t": 1797047864, "c": "Ping Identity", "title": "Staff Software Quality Engineer", "why": "excluded:engineer"}
-{"t": 1797047864, "c": "Cloudflare", "title": "Senior Systems Engineer, AI Search", "why": "excluded:engineer"}
-{"t": 1797047864, "c": "Cloudflare", "title": "Systems Engineer", "why": "excluded:engineer"}
-{"t": 1797047864, "c": "Fastly", "title": "Inbound Sales Development Representative", "why": "location: Denver, CO"}
-{"t": 1797047864, "c": "Fastly", "title": "Senior Customer Solutions Engineer, Cloud", "why": "excluded:engineer"}
-{"t": 1797047864, "c": "Fastly", "title": "Talent Development Director", "why": "excluded:director"}
-{"t": 1797047864, "c": "Twilio", "title": "Manager, Software Engineering", "why": "excluded:engineer"}
-{"t": 1797047864, "c": "Twilio", "title": "Presales Engineer (French speaker)", "why": "excluded:engineer"}
-{"t": 1797047864, "c": "Twilio", "title": "Technical Account Manager 3", "why": "excluded:technical account"}
-{"t": 1797047864, "c": "Bandwidth", "title": "IT Audit Manager", "why": "excluded:audit"}
-{"t": 1797047864, "c": "Bandwidth", "title": "Software Engineer (Developer Relations, SI Integrations)", "why": "excluded:engineer"}
-{"t": 1797047864, "c": "Bandwidth", "title": "Sr. Data Platform Engineer ", "why": "excluded:engineer"}
-{"t": 1797047864, "c": "Bandwidth", "title": "Sr. Software Engineer (Billing)", "why": "excluded:engineer"}
-{"t": 1797047864, "c": "Bandwidth", "title": "Sr. Software Engineer (Messaging)", "why": "excluded:engineer"}
-{"t": 1797047864, "c": "Vonage", "title": "UX Designer", "why": "excluded:designer"}
-{"t": 1797047864, "c": "Tebra", "title": "Data Integration Specialist I", "why": "excluded:data"}
-{"t": 1797047864, "c": "Oscar", "title": "Associate, Risk Adjustment Auditor", "why": "excluded:audit"}
-{"t": 1797047864, "c": "ClearGov", "title": "Senior Technical Recruiter", "why": "excluded:recruit"}
-{"t": 1797047864, "c": "Cortex", "title": "Senior Product Designer", "why": "excluded:designer"}
-{"t": 1797047864, "c": "GitLab", "title": "Solutions Architect, LATAM", "why": "excluded:architect"}
-{"t": 1797047864, "c": "Fivetran", "title": "Sr. Analytics Engineer - R&D", "why": "excluded:engineer"}
-{"t": 1797047864, "c": "Kaseya", "title": "Director, Customer Communications", "why": "excluded:director"}
-{"t": 1797047864, "c": "Kaseya", "title": "Manager, Sales Development Representative ", "why": "location: Miami, FL"}
-{"t": 1797047864, "c": "Kaseya", "title": "Senior Director, Global NOC Operations", "why": "excluded:director"}
-{"t": 1797047864, "c": "Kaseya", "title": "Software Engineer II\u2013 Backup (Go/PHP)", "why": "excluded:engineer"}
-{"t": 1797047864, "c": "Trace3", "title": "Sr. Solutions Architect | Security (Remote) ", "why": "excluded:security"}
-{"t": 1797047864, "c": "Housecall Pro", "title": "Senior Product Manager II (Payments)", "why": "excluded:product manager"}
-{"t": 1797047864, "c": "Dropbox", "title": "FDE & AI Platform Engineering Manager, Corp IT", "why": "excluded:engineer"}
-{"t": 1797047864, "c": "Dropbox", "title": "FDE & AI Platform Engineering Manager, Corp IT", "why": "excluded:engineer"}
-{"t": 1797047864, "c": "Dropbox", "title": "FDE & AI Platform Engineering Manager, Corp IT", "why": "excluded:engineer"}
-{"t": 1797047864, "c": "Dropbox", "title": "Principal Product Manager, Tigris Agent Cloud", "why": "excluded:principal"}
-{"t": 1797047864, "c": "Dropbox", "title": "Principal Product Manager, Tigris Agent Cloud   ", "why": "excluded:principal"}
-{"t": 1797047864, "c": "AMN Healthcare Allied", "title": "Director of Business Development, Nuclear Construction", "why": "excluded:director"}
-{"t": 1797047864, "c": "Coast Medical Service", "title": "Senior Compliance Manager, Product and Marketing", "why": "excluded:marketing"}
-{"t": 1797047864, "c": "Lyft", "title": "Associate Counsel, Corporate", "why": "excluded:counsel"}
-{"t": 1797047864, "c": "Lyft", "title": "Counsel, Corporate M&A", "why": "excluded:counsel"}
-{"t": 1797047864, "c": "Lyft", "title": "Data Scientist, Causal Inference - Offerings", "why": "excluded:data"}
-{"t": 1797047864, "c": "Lyft", "title": "Senior Software Engineer, iOS", "why": "excluded:engineer"}
-{"t": 1797047864, "c": "Solutions by Sanford", "title": "Director, Payer Operations", "why": "excluded:director"}
-{"t": 1797047864, "c": "BAYADA Home Health Care", "title": "Director, Assistive Care | Main Line Adult ", "why": "excluded:director"}
-{"t": 1797047864, "c": "BAYADA Home Health Care", "title": "Home Care Director, Assistive Care", "why": "excluded:director"}
-{"t": 1797047864, "c": "Lattice", "title": "Staff AI Product Manager", "why": "excluded:staff"}
-{"t": 1797047864, "c": "Clear", "title": "Manager, B2B Marketing Operations (CLEAR1 - B2B)", "why": "excluded:marketing"}
-{"t": 1797047864, "c": "Clear", "title": "Product Marketing Manager (B2C)", "why": "excluded:marketing"}
-{"t": 1797047864, "c": "Iterable", "title": "Business Development Representative", "why": "location: London (Remote)"}
-{"t": 1797047864, "c": "1Password", "title": "Senior Developer, Developer Ecosystems", "why": "excluded:developer"}
-{"t": 1797047864, "c": "Workhuman", "title": "Director, Client Management", "why": "excluded:director"}
-{"t": 1797047864, "c": "Jobber", "title": "Senior Product Marketing Manager, Fintech", "why": "excluded:marketing"}
-{"t": 1797047864, "c": "Weave", "title": "VP of Revenue Operations", "why": "excluded:vp"}
-{"t": 1797047864, "c": "Handshake", "title": "Staff Software Engineer, Pay, Trust and Safety", "why": "excluded:engineer"}
-{"t": 1797047864, "c": "Handshake", "title": "Forward Deployed Engineer, LLM Safety", "why": "excluded:engineer"}
-{"t": 1797047864, "c": "Handshake", "title": "Forward Deployed Engineer II", "why": "excluded:engineer"}
-{"t": 1797047864, "c": "SurveyMonkey", "title": "Staff Data Scientist", "why": "excluded:staff"}
-{"t": 1797047864, "c": "Rho", "title": "Staff Security Engineer", "why": "excluded:engineer"}
-{"t": 1797047864, "c": "DoorLoop", "title": "Director of People Enablement", "why": "excluded:director"}
-{"t": 1797047864, "c": "DoorLoop", "title": "Senior AI Engineer", "why": "excluded:engineer"}
-{"t": 1797047864, "c": "DoorLoop", "title": "Growth Product Manager", "why": "excluded:product manager"}
-{"t": 1797047864, "c": "Frontify", "title": "Senior Manager, Security Operations", "why": "excluded:security"}
-{"t": 1797047864, "c": "Frontify", "title": "Commercial Counsel (7-month FTC)", "why": "excluded:counsel"}
-{"t": 1797047864, "c": "Amplitude", "title": "Staff Software Engineer (Developer Experience) ", "why": "excluded:engineer"}
-{"t": 1797047864, "c": "Amplitude", "title": "Regional Marketing Lead - UKI", "why": "excluded:marketing"}
-{"t": 1797047864, "c": "Mindbody", "title": "Senior Marketing Analytics and Intelligence Manager", "why": "excluded:marketing"}
-{"t": 1797047864, "c": "Trulioo", "title": "Senior Product Manager, Business Verification (KYB)", "why": "excluded:product manager"}
-{"t": 1797047864, "c": "Sardine", "title": "Enterprise Business Development Representative", "why": "location: Brazil (Remote)"}
-{"t": 1797047864, "c": "Sierra Nevada Corporation", "title": "Legal Analyst", "why": "excluded:legal"}
-{"t": 1797047864, "c": "Sierra Nevada Corporation", "title": "Senior Product Counsel", "why": "excluded:counsel"}
-{"t": 1797047864, "c": "Silver Creek Transportation", "title": "Fuse - Forward Deployed Engineer, Business Optimization", "why": "excluded:engineer"}
-{"t": 1797047864, "c": "Silver Creek Transportation", "title": "Fuse - AI Engineer, People Operations", "why": "excluded:engineer"}
-{"t": 1797047864, "c": "Homebase", "title": "Head of Customer Growth & Retention", "why": "excluded:head of"}
-{"t": 1797047864, "c": "Zip", "title": "Senior Solution Engineer (Pre-Sales)", "why": "excluded:engineer"}
-{"t": 1797047864, "c": "Protective Life", "title": "Associate Data Engineer - Obsidian", "why": "excluded:engineer"}
-{"t": 1797047864, "c": "Versapay", "title": "Director of Product Management, Payments Gateway", "why": "excluded:director"}
-{"t": 1797047864, "c": "Versapay", "title": "Director of Product Management, Payments Gateway", "why": "excluded:director"}
-{"t": 1797047864, "c": "Versapay", "title": "Director, Legal", "why": "excluded:director"}
-{"t": 1797047864, "c": "Veeva", "title": "Vice President/Director - Quality Strategy - CPG", "why": "excluded:director"}
-{"t": 1797047864, "c": "Veeva", "title": "Vice President/Director - Quality Strategy - CPG", "why": "excluded:director"}
-{"t": 1797047864, "c": "Smarsh", "title": "Senior Product Manager, Professional Archive", "why": "excluded:product manager"}
-{"t": 1797047864, "c": "Lucidworks", "title": "Client Success Engineer", "why": "excluded:engineer"}
-{"t": 1797047864, "c": "Mitek Systems", "title": "Accountant (6 Month Fixed Term Contract)", "why": "excluded:accountant"}
-{"t": 1797047864, "c": "The Intersect Group", "title": "Power Developer", "why": "excluded:developer"}
-{"t": 1797047864, "c": "Salesforce", "title": "Product Management Director (Employee Service)", "why": "excluded:director"}
-{"t": 1797047864, "c": "Salesforce", "title": "Data Scientist Architect (Security Risk Assurance)", "why": "excluded:data"}
-{"t": 1797047864, "c": "Salesforce", "title": "Lead UX Engineer, Design Systems", "why": "excluded:engineer"}
-{"t": 1797047864, "c": "Salesforce", "title": "Director, Software Engineering", "why": "excluded:engineer"}
-{"t": 1797047864, "c": "Salesforce", "title": "SVP Experience Operations & AI Transformation", "why": "excluded:vp"}
-{"t": 1797047864, "c": "Salesforce", "title": "Product Security Lead", "why": "excluded:security"}
-{"t": 1797047864, "c": "Salesforce", "title": "Product Marketing Manager, Agent Exchange", "why": "excluded:marketing"}
-{"t": 1797047864, "c": "Salesforce", "title": "Software Engineer", "why": "excluded:engineer"}
-{"t": 1797047864, "c": "Salesforce", "title": "RVP Sales, Service Cloud", "why": "excluded:vp"}
-{"t": 1797047864, "c": "Salesforce", "title": "Salesforce Success Architect Marketing Cloud", "why": "excluded:marketing"}
-{"t": 1797047864, "c": "Salesforce", "title": "Senior Forward Deployed Engineer, Fin - Digital Enterprise Technology", "why": "excluded:engineer"}
-{"t": 1797047864, "c": "Salesforce", "title": "Senior Manager, GTM Product Marketing", "why": "excluded:marketing"}
-{"t": 1797047864, "c": "Salesforce", "title": "Success Architect", "why": "excluded:architect"}
-{"t": 1797047864, "c": "Salesforce", "title": "Senior Data Engineer, Salesforce Data Health Insights", "why": "excluded:engineer"}
-{"t": 1797047864, "c": "Salesforce", "title": "Senior Product Manager, Hyperforce Platform", "why": "excluded:product manager"}
-{"t": 1797047864, "c": "Salesforce", "title": "Software Engineering MTS", "why": "excluded:engineer"}
-{"t": 1797047864, "c": "Salesforce", "title": "Site Reliability Engineer - Gov Cloud", "why": "excluded:engineer"}
-{"t": 1797047864, "c": "Salesforce", "title": "Director, Solutions Builder", "why": "excluded:director"}
-{"t": 1797047864, "c": "Salesforce", "title": "AI Deployment Strategist/ Principal Strategic Builder, Italian Speaking", "why": "excluded:principal"}
-{"t": 1797047864, "c": "Salesforce", "title": "Recruitment Marketing Manager", "why": "excluded:recruit"}
-{"t": 1797047864, "c": "Salesforce", "title": "Senior Director, Employment Legal (JAPAC)", "why": "excluded:director"}
-{"t": 1797047864, "c": "Salesforce", "title": "Director, Technical Consulting \u2013 Salesforce Principal Architect (Consumer Goods Domain)", "why": "excluded:director"}
-{"t": 1797047864, "c": "ZipLiens", "title": "Senior Software Engineer - Full Stack", "why": "excluded:engineer"}
-{"t": 1797047864, "c": "LRN", "title": "WordPress Developer & Visual Designer", "why": "excluded:developer"}
-{"t": 1797047864, "c": "Acumatica", "title": "Senior Strategic Sales Development Specialist", "why": "location: Bellevue, WA, us (Remote)"}
-{"t": 1797047864, "c": "Rippling", "title": "Customer Support Specialist, Payroll Tax", "why": "excluded:payroll"}
-{"t": 1797047864, "c": "Rippling", "title": "Enterprise Sales Manager, AI & Data Cloud", "why": "excluded:data"}
-{"t": 1797047864, "c": "Rippling", "title": "Global Payroll Support Specialist", "why": "excluded:payroll"}
-{"t": 1797047864, "c": "Rippling", "title": "Sr. Program Manager, Sales Enablement - Learning & Content Architect", "why": "excluded:architect"}
-{"t": 1797047864, "c": "Rippling", "title": "Staff Software Engineer - Payroll AI Experience", "why": "excluded:engineer"}
-{"t": 1797047864, "c": "Harbor Compliance", "title": "Sr. Product Product Marketing Manager", "why": "excluded:marketing"}
-{"t": 1797086492, "c": "Cohere Health", "title": "Senior Product Manager", "why": "excluded:product manager"}
-{"t": 1797086492, "c": "Cohere Health", "title": "Sr. Applied Scientist", "why": "excluded:scientist"}
-{"t": 1797086492, "c": "Virtuous Tech Inc", "title": "Senior Product Security Engineer", "why": "excluded:engineer"}
-{"t": 1797086492, "c": "ChowNow", "title": "Senior Product Manager, Platform", "why": "excluded:product manager"}
-{"t": 1797086492, "c": "Smarsh", "title": "Senior Product Manager, Professional Archive", "why": "excluded:product manager"}
-{"t": 1797086492, "c": "Rippling", "title": "Senior Software Engineer", "why": "excluded:engineer"}
-{"t": 1797141336, "c": "Qualtrics", "title": "Director, Global Financial Operations", "why": "excluded:director"}
-{"t": 1797141336, "c": "Alarm.com", "title": "Device Engineer II", "why": "excluded:engineer"}
-{"t": 1797141336, "c": "Cloudflare", "title": "Technical Program Manager, Data Center Spares and RMA", "why": "excluded:data"}
-{"t": 1797141336, "c": "Twilio", "title": "Machine Learning Engineer L2", "why": "excluded:engineer"}
-{"t": 1797141336, "c": "Twilio", "title": "Machine Learning Engineer L3", "why": "excluded:engineer"}
-{"t": 1797141336, "c": "Twilio", "title": "Software Engineer (L2)", "why": "excluded:engineer"}
-{"t": 1797141336, "c": "Bazaarvoice", "title": "Sales Development Representative", "why": "location: London"}
-{"t": 1797141336, "c": "Bazaarvoice", "title": "Sales Development Representative (German Speaking)", "why": "location: Munich"}
-{"t": 1797219803, "c": "StockX", "title": "Engineering Manager", "why": "excluded:engineer"}
-{"t": 1797219803, "c": "Brex", "title": "Head of Small Business & Startup Sales", "why": "excluded:head of"}
-{"t": 1797219803, "c": "Brex", "title": "Head of Small Business & Startup Sales", "why": "excluded:head of"}
-{"t": 1797219803, "c": "Brex", "title": "Head of Small Business & Startup Sales", "why": "excluded:head of"}
-{"t": 1797219803, "c": "Chime", "title": "Director, Operational & Technology Risk", "why": "excluded:director"}
-{"t": 1797219803, "c": "Five9", "title": "Senior CPQ Developer", "why": "excluded:developer"}
-{"t": 1797219803, "c": "Five9", "title": "Senior CPQ Developer", "why": "excluded:developer"}
-{"t": 1797219803, "c": "Ping Identity", "title": "Senior Site Reliability Engineer", "why": "excluded:engineer"}
-{"t": 1797219803, "c": "Cloudflare", "title": "Senior Customer Engineer, iGaming ", "why": "excluded:engineer"}
-{"t": 1797219803, "c": "Riskified", "title": "Data Engineer ", "why": "excluded:engineer"}
-{"t": 1797219803, "c": "Riskified", "title": "Senior Software Engineer ", "why": "excluded:engineer"}
-{"t": 1797219803, "c": "GitLab", "title": "Senior Solutions Architect (Australia)", "why": "excluded:architect"}
-{"t": 1797219803, "c": "GoDaddy", "title": "Senior Engineering Manager - Data & AI", "why": "excluded:engineer"}
-{"t": 1797219803, "c": "Adyen", "title": "Engineering Manager - Android", "why": "excluded:engineer"}
-{"t": 1797219803, "c": "Xero", "title": "Staff Applied Scientist - AI Products", "why": "excluded:staff"}
-{"t": 1797219803, "c": "Hinge Health", "title": "Senior AI Scientist", "why": "excluded:scientist"}
-{"t": 1797219803, "c": "DoorLoop", "title": "Marketing Lead Designer (Maternity Leave Cover)", "why": "excluded:designer"}
-{"t": 1797219803, "c": "Paddle", "title": "Event Marketing Associate", "why": "excluded:marketing"}
-{"t": 1797219803, "c": "Mindbody", "title": "Technical Account Manager", "why": "excluded:technical account"}
-{"t": 1797219803, "c": "Lemonade", "title": "Senior Insurance Product Manager, UK Market", "why": "excluded:product manager"}
-{"t": 1797219803, "c": "Rev.com", "title": "Legal Transcription Quality & Formatting Specialist ", "why": "excluded:legal"}
-{"t": 1797219803, "c": "Salesforce", "title": "Chief Technology Strategy Architect - Enterprise AI + Data", "why": "excluded:data"}
-{"t": 1797219803, "c": "Salesforce", "title": "Marketing Specialist, EMEA - Slack", "why": "excluded:marketing"}
-{"t": 1797219803, "c": "Salesforce", "title": "Senior Offensive AI Security Researcher", "why": "excluded:security"}
-{"t": 1797251165, "c": "Cognism", "title": "Applied Scientist III", "why": "excluded:scientist"}
-{"t": 1797251165, "c": "Figma", "title": "Technical Support Engineer, Plugin & Apps (Bengaluru, India)", "why": "excluded:engineer"}
-{"t": 1797251165, "c": "New Relic", "title": "Senior Recruiter", "why": "excluded:recruit"}
-{"t": 1797251165, "c": "Sumo Logic", "title": "Technical Support Engineer", "why": "excluded:engineer"}
-{"t": 1797251165, "c": "Okta", "title": "Staff Software Engineer, Apple", "why": "excluded:engineer"}
-{"t": 1797251165, "c": "Okta", "title": "Staff Software Engineer, Backend", "why": "excluded:engineer"}
-{"t": 1797251165, "c": "Okta", "title": "Staff Software Engineer, Windows", "why": "excluded:engineer"}
-{"t": 1797251165, "c": "Coursera", "title": "Account Director (Strategic Segment), METAP", "why": "excluded:director"}
-{"t": 1797251165, "c": "Trustpilot", "title": "Product & Engineering Operations Manager", "why": "excluded:engineer"}
-{"t": 1797251165, "c": "Sprout Social", "title": "Sales Development Representative ", "why": "location: Dublin"}
-{"t": 1797251165, "c": "ShipMonk", "title": "Sr. Product Manager, Transportation", "why": "excluded:product manager"}
-{"t": 1797251165, "c": "Alarm.com", "title": "Senior Software Engineer \u2013 Web Platform & Localization", "why": "excluded:engineer"}
-{"t": 1797251165, "c": "Alarm.com", "title": "Software Engineer II \u2013 Localization & Internationalization", "why": "excluded:engineer"}
-{"t": 1797251165, "c": "Alarm.com", "title": "Software Engineer II \u2013 Web Platform", "why": "excluded:engineer"}
-{"t": 1797251165, "c": "Ping Identity", "title": "Senior Quality Assurance Engineer", "why": "excluded:engineer"}
-{"t": 1797251165, "c": "Vonage", "title": "Product Manager \u2013 Contact Centre Supervisor Experience and Insights ", "why": "excluded:product manager"}
-{"t": 1797251165, "c": "Vonage", "title": "Senior Platform Engineer", "why": "excluded:engineer"}
-{"t": 1797251165, "c": "Payoneer", "title": "Senior Software Engineer (C#/.Net)", "why": "excluded:engineer"}
-{"t": 1797251165, "c": "Kaseya", "title": "Principal Software Engineer - (.NET Full stack  + API)", "why": "excluded:engineer"}
-{"t": 1797251165, "c": "Kaseya", "title": "Senior Staff Software Engineer - 260916-5", "why": "excluded:engineer"}
-{"t": 1797251165, "c": "Lyft", "title": "Software Engineer, Risk - Accident Reporting", "why": "excluded:engineer"}
-{"t": 1797251165, "c": "Adyen", "title": "Senior Product Manager - Risk Capabilities Engine", "why": "excluded:product manager"}
-{"t": 1797251165, "c": "Gorgias", "title": "Senior Design Engineer", "why": "excluded:engineer"}
-{"t": 1797251165, "c": "Rev.com", "title": "Payroll & Benefits Accountant", "why": "excluded:accountant"}
-{"t": 1797251165, "c": "Coupa", "title": "Software Engineer (.NET) - 11763 (Hyderabad)", "why": "excluded:engineer"}
-{"t": 1797251165, "c": "Salesforce", "title": "AI/ML Technical Architect/Senior Technical Architect", "why": "excluded:architect"}
-{"t": 1797251165, "c": "Salesforce", "title": "Director \u2013 AI and Innovation Lab", "why": "excluded:director"}
-{"t": 1797251165, "c": "Salesforce", "title": "Associate Technical Support Engineer \u2014 Cloud Success (multilingual)", "why": "excluded:engineer"}
-{"t": 1797251165, "c": "Salesforce", "title": "Director  Strategy & Programs", "why": "excluded:director"}
-{"t": 1797251165, "c": "Salesforce", "title": "Salesforce Technical Architect (FSC Cloud exp mandatory)", "why": "excluded:architect"}
 {"t": 1797251165, "c": "Salesforce", "title": "Salesforce Technical Architect - Consumer Goods", "why": "excluded:architect"}
 {"t": 1797329696, "c": "Fanatics Collectibles", "title": "Staff Frontend Engineer, Platform (Remote)", "why": "excluded:engineer"}
 {"t": 1797329696, "c": "Fanatics Betting & Gaming", "title": "Staff Engineer - Full Stack (Java/Kotlin) REMOTE ", "why": "excluded:engineer"}
@@ -608,3 +398,116 @@
 {"t": 1797396961, "c": "Rippling", "title": "Sales Recruiter", "why": "excluded:recruit"}
 {"t": 1797396961, "c": "beehiiv", "title": "AI Internal Tools Engineer (Global)", "why": "excluded:engineer"}
 {"t": 1797396961, "c": "Ethos", "title": "Director of Business Development", "why": "excluded:director"}
+{"t": 1797451734, "c": "Fanatics Collectibles", "title": "Product Manager - Entertainment", "why": "excluded:product manager"}
+{"t": 1797451734, "c": "Fleetio", "title": "Senior Analytics Engineer, GTM", "why": "excluded:engineer"}
+{"t": 1797451734, "c": "Scopely", "title": "Senior Systems Designer - Marvel Strike Force", "why": "excluded:designer"}
+{"t": 1797451734, "c": "Asana", "title": "Senior Software Engineer, Product", "why": "excluded:engineer"}
+{"t": 1797451734, "c": "Figma", "title": "Senior Revenue Accountant", "why": "excluded:accountant"}
+{"t": 1797451734, "c": "Klaviyo", "title": "Outbound Business Development Representative - France", "why": "location: Dublin, IE"}
+{"t": 1797451734, "c": "Attentive", "title": "Principal Product Manager, AI Reporting and Measurement", "why": "excluded:principal"}
+{"t": 1797451734, "c": "Pendo", "title": "Customer Engineer (Pre & Post Sales)", "why": "excluded:engineer"}
+{"t": 1797451734, "c": "PagerDuty", "title": "Principal Customer Success Manager", "why": "excluded:principal"}
+{"t": 1797451734, "c": "PagerDuty", "title": "Principal Customer Success Manager ", "why": "excluded:principal"}
+{"t": 1797451734, "c": "Okta", "title": "Senior Software Engineer", "why": "excluded:engineer"}
+{"t": 1797451734, "c": "Okta", "title": "Staff Software Engineer - Infra & Database", "why": "excluded:engineer"}
+{"t": 1797451734, "c": "OneTrust", "title": "Sales Director, Aspirational Big Bets", "why": "excluded:director"}
+{"t": 1797451734, "c": "OneTrust", "title": "Senior Field Marketing Specialist", "why": "excluded:marketing"}
+{"t": 1797451734, "c": "OneTrust", "title": "Senior Sales Recruiter", "why": "excluded:recruit"}
+{"t": 1797451734, "c": "OneTrust", "title": "Senior Sales Recruiter", "why": "excluded:recruit"}
+{"t": 1797451734, "c": "OneTrust", "title": "Senior Staff Software Engineer ", "why": "excluded:engineer"}
+{"t": 1797451734, "c": "Gusto", "title": "Senior Security Engineer, Endpoint & IT Security", "why": "excluded:engineer"}
+{"t": 1797451734, "c": "Yext", "title": "Staff Security Engineer ", "why": "excluded:engineer"}
+{"t": 1797451734, "c": "Cision", "title": "Principal DevOps Engineer", "why": "excluded:engineer"}
+{"t": 1797451734, "c": "Brandwatch", "title": "Principal DevOps Engineer", "why": "excluded:engineer"}
+{"t": 1797451734, "c": "HighRadius", "title": "Technical Account Manager", "why": "excluded:technical account"}
+{"t": 1797451734, "c": "Flexport", "title": "Security Engineer, Corporate Security", "why": "excluded:engineer"}
+{"t": 1797451734, "c": "Flexport", "title": "Security Engineer, Product Security", "why": "excluded:engineer"}
+{"t": 1797451734, "c": "Vercel", "title": "Software Engineer, Full-Stack", "why": "excluded:engineer"}
+{"t": 1797451734, "c": "Togetherwork", "title": "Application Support Engineer I ", "why": "excluded:engineer"}
+{"t": 1797451734, "c": "Verkada", "title": "Enterprise Sales Development Manager", "why": "excluded:sales development manager"}
+{"t": 1797451734, "c": "Alarm.com", "title": "Senior IT Internal Auditor", "why": "excluded:audit"}
+{"t": 1797451734, "c": "Netradyne", "title": "AI Research & Engineering Intern-1", "why": "excluded:engineer"}
+{"t": 1797451734, "c": "Netradyne", "title": "Senior Engineer - Hardware", "why": "excluded:engineer"}
+{"t": 1797451734, "c": "Netradyne", "title": "Staff Engineer - Business Systems - Salesforce", "why": "excluded:engineer"}
+{"t": 1797451734, "c": "Carvana", "title": "Security Associate II ", "why": "excluded:security"}
+{"t": 1797451734, "c": "Carvana", "title": "Security Operation Center Associate - 3rd Shift", "why": "excluded:security"}
+{"t": 1797451734, "c": "Five9", "title": "AI Engineer, Agent Tuning", "why": "excluded:engineer"}
+{"t": 1797451734, "c": "Five9", "title": "AI Engineer, Agent Tuning", "why": "excluded:engineer"}
+{"t": 1797451734, "c": "Stripe", "title": "Sales Manager, Tax", "why": "excluded:tax"}
+{"t": 1797451734, "c": "TripActions", "title": "AI Solutions Architect", "why": "excluded:architect"}
+{"t": 1797451734, "c": "TripActions", "title": "Regional Director, Commercial Sales", "why": "excluded:director"}
+{"t": 1797451734, "c": "Anaplan", "title": "Solution Architect, Professional Services (Supply Chain Planning)", "why": "excluded:architect"}
+{"t": 1797451734, "c": "Datadog", "title": "Field Marketing Manager (EMEA South)", "why": "excluded:marketing"}
+{"t": 1797451734, "c": "Datadog", "title": "Sales Development Representative (Africa)", "why": "location: Dublin, Ireland"}
+{"t": 1797451734, "c": "Datadog", "title": "Sales Development Representative (UKI)", "why": "location: Dublin, Ireland"}
+{"t": 1797451734, "c": "Datadog", "title": "Senior Marketing Manager - EMEA Executive Programs", "why": "excluded:marketing"}
+{"t": 1797451734, "c": "Datadog", "title": "Senior Sales Engineer - Majors (Germany)", "why": "excluded:engineer"}
+{"t": 1797451734, "c": "Elastic", "title": "Principal Security Research Engineer, AI Security (Endpoint)", "why": "excluded:engineer"}
+{"t": 1797451734, "c": "Elastic", "title": "Senior Sales Development Representative (Korean speaking)", "why": "location: Singapore"}
+{"t": 1797451734, "c": "Elastic", "title": "Senior Software Engineer - Agent Framework ", "why": "excluded:engineer"}
+{"t": 1797451734, "c": "Elastic", "title": "Senior Software Engineer - Agent Framework ", "why": "excluded:engineer"}
+{"t": 1797451734, "c": "Elastic", "title": "Senior Software Engineer - Agent Framework ", "why": "excluded:engineer"}
+{"t": 1797451734, "c": "Elastic", "title": "Senior Software Engineer - Agent Framework ", "why": "excluded:engineer"}
+{"t": 1797451734, "c": "Elastic", "title": "Senior Software Engineer, AI Observability", "why": "excluded:engineer"}
+{"t": 1797451734, "c": "Elastic", "title": "Senior Software Engineer, AI Observability", "why": "excluded:engineer"}
+{"t": 1797451734, "c": "Cloudflare", "title": "Engineering Director, Deploy at Scale", "why": "excluded:engineer"}
+{"t": 1797451734, "c": "Cloudflare", "title": "Network Deployment Engineer", "why": "excluded:engineer"}
+{"t": 1797451734, "c": "Cloudflare", "title": "Partner Engineer, Middle East & Turkey", "why": "excluded:engineer"}
+{"t": 1797451734, "c": "Cloudflare", "title": "Senior Product Manager, Browser Run", "why": "excluded:product manager"}
+{"t": 1797451734, "c": "Cloudflare", "title": "Senior Product Manager, Data Primitives", "why": "excluded:data"}
+{"t": 1797451734, "c": "Cloudflare", "title": "Senior Systems Engineer - Revenue Engineering", "why": "excluded:engineer"}
+{"t": 1797451734, "c": "Twilio", "title": "Technical Support Engineer 2", "why": "excluded:engineer"}
+{"t": 1797451734, "c": "GitLab", "title": "Senior Backend Engineer", "why": "excluded:engineer"}
+{"t": 1797451734, "c": "GitLab", "title": "Senior Engineering Manager, GitLab Delivery", "why": "excluded:engineer"}
+{"t": 1797451734, "c": "GitLab", "title": "Senior UX Designer, Marketing", "why": "excluded:designer"}
+{"t": 1797451734, "c": "GitLab", "title": "Site Reliability Engineer, Infrastructure Platforms \u2014 (Intermediate to Staff)", "why": "excluded:engineer"}
+{"t": 1797451734, "c": "Fivetran", "title": "Manager, Solutions Engineering (Commercial)", "why": "excluded:engineer"}
+{"t": 1797451734, "c": "Squarespace", "title": "Staff Software Engineer, Backend (Communications Platform)", "why": "excluded:engineer"}
+{"t": 1797451734, "c": "AMN Healthcare Allied", "title": "Traveling Project Safety Manager - Data Center, Power Generation, Life Science", "why": "excluded:data"}
+{"t": 1797451734, "c": "Lyft", "title": "Data Scientist, Algorithms - Integrity & Identity", "why": "excluded:data"}
+{"t": 1797451734, "c": "Via Elegante Assisted Living", "title": "Senior Android Engineer", "why": "excluded:engineer"}
+{"t": 1797451734, "c": "Via Elegante Assisted Living", "title": "Senior iOS Engineer", "why": "excluded:engineer"}
+{"t": 1797451734, "c": "Via Elegante Assisted Living", "title": "Strategy and Operations Principal ", "why": "excluded:principal"}
+{"t": 1797451734, "c": "Via Elegante Assisted Living", "title": "VP Transformation", "why": "excluded:vp"}
+{"t": 1797451734, "c": "Clear", "title": "Lead Product Manager, Digital Identity & Payments", "why": "excluded:product manager"}
+{"t": 1797451734, "c": "Novig", "title": "Recruiter", "why": "excluded:recruit"}
+{"t": 1797451734, "c": "Miter", "title": "Event Marketing Specialist", "why": "excluded:marketing"}
+{"t": 1797451734, "c": "Teamworks", "title": "Manager, Engineering (Football)", "why": "excluded:engineer"}
+{"t": 1797451734, "c": "Secureframe", "title": "Product Manager", "why": "excluded:product manager"}
+{"t": 1797451734, "c": "Jobber", "title": "Senior Software Security Engineer", "why": "excluded:engineer"}
+{"t": 1797451734, "c": "Jobber", "title": "Staff Security Software Engineer", "why": "excluded:engineer"}
+{"t": 1797451734, "c": "Handshake", "title": "Data Partnerships Lead - Embedded Professionals", "why": "excluded:data"}
+{"t": 1797451734, "c": "Handshake", "title": "Growth Marketing Manager", "why": "excluded:marketing"}
+{"t": 1797451734, "c": "Ramp", "title": "Sales Development Representative | New Grad", "why": "location: New York, NY (HQ) (Remote)"}
+{"t": 1797451734, "c": "Anrok", "title": "Software Engineer", "why": "excluded:engineer"}
+{"t": 1797451734, "c": "Anrok", "title": "Data Engineer", "why": "excluded:engineer"}
+{"t": 1797451734, "c": "Rho", "title": "Engineering Manager", "why": "excluded:engineer"}
+{"t": 1797451734, "c": "Socure", "title": "Account Executive Director, Big Tech + AI  ", "why": "excluded:director"}
+{"t": 1797451734, "c": "Kin", "title": "Director, Financial & External Reporting", "why": "excluded:director"}
+{"t": 1797451734, "c": "Snyk", "title": "Manager, Sales Development", "why": "location: United States - Boston Office"}
+{"t": 1797451734, "c": "Silver Creek Transportation", "title": "HealthTech Startup - Head of Sales", "why": "excluded:head of"}
+{"t": 1797451734, "c": "HighLevel", "title": "Product Marketing Associate II", "why": "excluded:marketing"}
+{"t": 1797451734, "c": "Lendbuzz", "title": "AI Productivity Engineer", "why": "excluded:engineer"}
+{"t": 1797451734, "c": "Firstup", "title": "Director, FP&A", "why": "excluded:director"}
+{"t": 1797451734, "c": "Mindtickle", "title": "Senior Graphic Designer", "why": "excluded:designer"}
+{"t": 1797451734, "c": "Veeva", "title": "Senior Software Engineer", "why": "excluded:engineer"}
+{"t": 1797451734, "c": "Coupa", "title": "Deployment Strategist, Legal Agentic Solutions", "why": "excluded:legal"}
+{"t": 1797451734, "c": "Outreach", "title": "Global Partner Director, Strategic Alliances", "why": "excluded:director"}
+{"t": 1797451734, "c": "Olo", "title": "Security Engineer - Blue Team", "why": "excluded:engineer"}
+{"t": 1797451734, "c": "Restaurant365", "title": "Staff Forward Deployed Engineer", "why": "excluded:engineer"}
+{"t": 1797451734, "c": "Salesforce", "title": "Director, Solution Engineering", "why": "excluded:engineer"}
+{"t": 1797451734, "c": "Salesforce", "title": "Software Engineer SMTS", "why": "excluded:engineer"}
+{"t": 1797451734, "c": "Salesforce", "title": "Senior Director, Software Engineering - MeshMesh", "why": "excluded:engineer"}
+{"t": 1797451734, "c": "Salesforce", "title": "Forward Deployed Engineer - Colombia", "why": "excluded:engineer"}
+{"t": 1797451734, "c": "Salesforce", "title": "Principal Solution Engineer", "why": "excluded:engineer"}
+{"t": 1797451734, "c": "Salesforce", "title": "Summer 2027 Intern - Finance Operations Associate", "why": "excluded:intern"}
+{"t": 1797451734, "c": "Salesforce", "title": "Experimentation Developer, Lead", "why": "excluded:developer"}
+{"t": 1797451734, "c": "Salesforce", "title": "Senior Account Solution Engineer", "why": "excluded:engineer"}
+{"t": 1797451734, "c": "Salesforce", "title": "Data Analyst Interns", "why": "excluded:data"}
+{"t": 1797451734, "c": "Salesforce", "title": "Sales Development Representative (Taiwan Market)", "why": "location: Taiwan - Remote"}
+{"t": 1797451734, "c": "Salesforce", "title": "Field Marketing Analyst", "why": "excluded:marketing"}
+{"t": 1797451734, "c": "Salesforce", "title": "Senior Motion Designer", "why": "excluded:designer"}
+{"t": 1797451734, "c": "BDA", "title": "Business Development Representative - Restoration Services", "why": "location: Knoxville"}
+{"t": 1797451734, "c": "Rippling", "title": "Senior Engineering Manager - Benefits Marketplace", "why": "excluded:engineer"}
+{"t": 1797451734, "c": "Rippling", "title": "Software Engineer II - Time and Attendance", "why": "excluded:engineer"}
+{"t": 1797451734, "c": "beehiiv", "title": "Lead Engineer, Podcasts (U.S.)", "why": "excluded:engineer"}
