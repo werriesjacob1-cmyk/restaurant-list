@@ -1,48 +1,3 @@
-{"t": 1797470658, "c": "Handshake", "title": "Software Engineer Intern", "why": "excluded:engineer"}
-{"t": 1797470658, "c": "Hinge Health", "title": "Senior Quality Engineer", "why": "excluded:engineer"}
-{"t": 1797470658, "c": "Amplitude", "title": "Staff Secruity Software Engineer ", "why": "excluded:engineer"}
-{"t": 1797470658, "c": "Mindbody", "title": "SMB Sales Specialist", "why": "location: Madrid"}
-{"t": 1797470658, "c": "Mindbody", "title": "SMB Sales Specialist", "why": "location: Paris"}
-{"t": 1797470658, "c": "Mindbody", "title": "SMB Sales Specialist", "why": "location: Marseille"}
-{"t": 1797470658, "c": "MeridianLink", "title": "Staff Software Engineer - Core Lending Platform", "why": "excluded:engineer"}
-{"t": 1797470658, "c": "Sierra Nevada Corporation", "title": "Creative Director", "why": "excluded:director"}
-{"t": 1797470658, "c": "Zip", "title": "Managing Director, Enterprise Transformation Office - Retail and Hospitality", "why": "excluded:director"}
-{"t": 1797470658, "c": "Lyra Health", "title": "Data Integration Senior Associate", "why": "excluded:data"}
-{"t": 1797470658, "c": "Loadsmart", "title": "Enterprise Sales Director", "why": "excluded:director"}
-{"t": 1797470658, "c": "Mitek Systems", "title": "Vice President, Legal \u2013 Privacy & Product", "why": "excluded:vice president"}
-{"t": 1797470658, "c": "Salesforce", "title": "Head of Technical Program Management - Slack", "why": "excluded:head of"}
-{"t": 1797470658, "c": "Salesforce", "title": "User Interface/User Experience Principal Architect", "why": "excluded:principal"}
-{"t": 1797470658, "c": "Salesforce", "title": "Data Scientist Senior", "why": "excluded:data"}
-{"t": 1797470658, "c": "Salesforce", "title": "Senior Principal Partner Success Manager", "why": "excluded:principal"}
-{"t": 1797470658, "c": "Salesforce", "title": "Forward Deployed Engineer", "why": "excluded:engineer"}
-{"t": 1797470658, "c": "Salesforce", "title": "Forward Deployed Engineer", "why": "excluded:engineer"}
-{"t": 1797470658, "c": "Salesforce", "title": "Specialist Solution Engineer 7 (NE) AMER", "why": "excluded:engineer"}
-{"t": 1797470658, "c": "Salesforce", "title": "Forward Deployed Engineer", "why": "excluded:engineer"}
-{"t": 1797470658, "c": "Salesforce", "title": "Software Engineering SMTS", "why": "excluded:engineer"}
-{"t": 1797470658, "c": "Salesforce", "title": "Specialist Solution Engineer 6", "why": "excluded:engineer"}
-{"t": 1797470658, "c": "Salesforce", "title": "Software Engineering LMTS", "why": "excluded:engineer"}
-{"t": 1797470658, "c": "Salesforce", "title": "Data Scientist Senior", "why": "excluded:data"}
-{"t": 1797470658, "c": "Salesforce", "title": "Business Development Rep", "why": "location: Ireland - Dublin"}
-{"t": 1797470658, "c": "Salesforce", "title": "Senior Product Manager, AI-Native Customer Insights & Feedback", "why": "excluded:product manager"}
-{"t": 1797470658, "c": "Salesforce", "title": "Software Engineering LMTS", "why": "excluded:engineer"}
-{"t": 1797470658, "c": "Salesforce", "title": "Principal Software Engineer - Edge Network", "why": "excluded:engineer"}
-{"t": 1797470658, "c": "Salesforce", "title": "Senior Data Scientist", "why": "excluded:data"}
-{"t": 1797470658, "c": "Salesforce", "title": "Software Engineering SMTS", "why": "excluded:engineer"}
-{"t": 1797470658, "c": "Salesforce", "title": "User Interface/User Experience Principal", "why": "excluded:principal"}
-{"t": 1797470658, "c": "Salesforce", "title": "Software Engineering PMTS", "why": "excluded:engineer"}
-{"t": 1797470658, "c": "Salesforce", "title": "Software Engineering Architect", "why": "excluded:engineer"}
-{"t": 1797470658, "c": "Salesforce", "title": "Summer 2027 Intern - Slack Research, PhD", "why": "excluded:intern"}
-{"t": 1797470658, "c": "Salesforce", "title": "SVP & Chief Operating Officer, Missionforce", "why": "excluded:vp"}
-{"t": 1797470658, "c": "Rippling", "title": "Senior Forward Deployed Engineer", "why": "excluded:engineer"}
-{"t": 1797492747, "c": "Hudl", "title": "Sales Intern", "why": "excluded:intern"}
-{"t": 1797492747, "c": "Mitratech", "title": "Senior Software Engineer III ", "why": "excluded:engineer"}
-{"t": 1797492747, "c": "ZoomInfo", "title": "IT Support Engineer IV", "why": "excluded:engineer"}
-{"t": 1797492747, "c": "Zenoti", "title": "Senior Sales Engineer", "why": "excluded:engineer"}
-{"t": 1797492747, "c": "Yext", "title": "Revenue Accountant ", "why": "excluded:accountant"}
-{"t": 1797492747, "c": "Zocdoc", "title": "Senior Software Engineer, Zo", "why": "excluded:engineer"}
-{"t": 1797492747, "c": "Wrike", "title": "Senior Data Scientist", "why": "excluded:data"}
-{"t": 1797492747, "c": "Wrike", "title": "Senior Data Scientist", "why": "excluded:data"}
-{"t": 1797492747, "c": "Wrike", "title": "Senior Data Scientist", "why": "excluded:data"}
 {"t": 1797492747, "c": "Verkada", "title": "Enterprise Solutions Engineer, Muni", "why": "excluded:engineer"}
 {"t": 1797492747, "c": "Twilio", "title": "Demand Creation Regional Campaign Marketing Manager", "why": "excluded:marketing"}
 {"t": 1797492747, "c": "Bandwidth", "title": "Sr. Software Engineer (Messaging Provisioning)", "why": "excluded:engineer"}
@@ -443,3 +398,18 @@
 {"t": 1797638202, "c": "Salesforce", "title": "Product Manager", "why": "excluded:product manager"}
 {"t": 1797638202, "c": "Salesforce", "title": "Senior Product Manager", "why": "excluded:product manager"}
 {"t": 1797638202, "c": "Rippling", "title": "Global Payroll Specialist - Chile", "why": "excluded:payroll"}
+{"t": 1797656290, "c": "Algolia", "title": "Product Marketing Manager", "why": "excluded:marketing"}
+{"t": 1797656290, "c": "Algolia", "title": "VP, Performance Marketing", "why": "excluded:marketing"}
+{"t": 1797656290, "c": "Five9", "title": "Principal Strategic Programs", "why": "excluded:principal"}
+{"t": 1797656290, "c": "TripActions", "title": "Manager, Sales Development", "why": "location: Los Angeles, CA"}
+{"t": 1797656290, "c": "Cloudflare", "title": "Intern Program Manager (12 month contract)", "why": "excluded:intern"}
+{"t": 1797656290, "c": "Cloudflare", "title": "Intern Program Manager (12 month contract)", "why": "excluded:intern"}
+{"t": 1797656290, "c": "Cloudflare", "title": "University / Early Talent Recruiter", "why": "excluded:recruit"}
+{"t": 1797656290, "c": "Xero", "title": "Senior Engineer - Accounting Core", "why": "excluded:engineer"}
+{"t": 1797656290, "c": "Xero", "title": "Senior Engineer - Payments Platform", "why": "excluded:engineer"}
+{"t": 1797656290, "c": "Xero", "title": "Lead Engineer - Data-In", "why": "excluded:engineer"}
+{"t": 1797656290, "c": "Xero", "title": "Senior Engineer - Data-In", "why": "excluded:engineer"}
+{"t": 1797656290, "c": "MeridianLink", "title": "Senior Integration Support Engineering Specialist ", "why": "excluded:engineer"}
+{"t": 1797656290, "c": "Sierra Nevada Corporation", "title": "Senior Accountant", "why": "excluded:accountant"}
+{"t": 1797656290, "c": "Rippling", "title": "Global Payroll Specialist - Brazil", "why": "excluded:payroll"}
+{"t": 1797656290, "c": "Rippling", "title": "Global Payroll Support Specialist - Brazil / Global", "why": "excluded:payroll"}
