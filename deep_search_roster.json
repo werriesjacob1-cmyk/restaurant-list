@@ -155,6 +155,34 @@
     [
       "lexroom",
       "lexroom"
+    ],
+    [
+      "standardbots",
+      "standardbots"
+    ],
+    [
+      "simpleclosure",
+      "simpleclosure"
+    ],
+    [
+      "rxpost",
+      "rxpost"
+    ],
+    [
+      "sentilink",
+      "sentilink"
+    ],
+    [
+      "apollo-graphql",
+      "apollo-graphql"
+    ],
+    [
+      "junction",
+      "junction"
+    ],
+    [
+      "cas",
+      "cas"
     ]
   ],
   "breezy": [
@@ -471,6 +499,10 @@
     [
       "clickstop",
       "clickstop"
+    ],
+    [
+      "datagrail",
+      "datagrail"
     ]
   ],
   "lever": [
@@ -557,6 +589,18 @@
     [
       "neuron7",
       "neuron7"
+    ],
+    [
+      "leantaas",
+      "leantaas"
+    ],
+    [
+      "everlywell",
+      "everlywell"
+    ],
+    [
+      "wpromote",
+      "wpromote"
     ]
   ],
   "personio": [
