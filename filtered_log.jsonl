@@ -1,35 +1,3 @@
-{"t": 1797883383, "c": "Salesforce", "title": "Data Engineer (Senior) - AI & Infra", "why": "excluded:engineer"}
-{"t": 1797883383, "c": "Salesforce", "title": "Senior Account Solution Engineer SMB - German Speaking", "why": "excluded:engineer"}
-{"t": 1797883383, "c": "Salesforce", "title": "Solution Engineer - Regrello", "why": "excluded:engineer"}
-{"t": 1797883383, "c": "Salesforce", "title": "Sr. Solution Engineer - Service Cloud", "why": "excluded:engineer"}
-{"t": 1797883383, "c": "Salesforce", "title": "Software Engineering MTS", "why": "excluded:engineer"}
-{"t": 1797883383, "c": "SmartRecruiters", "title": "Lead Engineering Operations Manager", "why": "excluded:engineer"}
-{"t": 1797883383, "c": "Acumatica", "title": "Senior Product Manager, APEX", "why": "excluded:product manager"}
-{"t": 1797905021, "c": "Fanatics Betting & Gaming", "title": "Staff Technical Program Manager, Data - Fanatics Core", "why": "excluded:staff"}
-{"t": 1797905021, "c": "Mitsubishi Motors NA", "title": "Human Resources Intern", "why": "excluded:intern"}
-{"t": 1797905021, "c": "CharterUP", "title": "Head of People", "why": "excluded:head of"}
-{"t": 1797905021, "c": "ZoomInfo", "title": "Sales Development Representative I", "why": "location: Bethesda, Maryland, United States; Vanco"}
-{"t": 1797905021, "c": "ZoomInfo", "title": "Sales Development Representative II", "why": "location: Bethesda, Maryland, United States; Vanco"}
-{"t": 1797905021, "c": "ZoomInfo", "title": "Sales Development Representative III", "why": "location: Bethesda, Maryland, United States; Vanco"}
-{"t": 1797905021, "c": "Attentive", "title": "Strategic Account Director (West)", "why": "excluded:director"}
-{"t": 1797905021, "c": "Braze", "title": "Senior Manager, Customer Marketing", "why": "excluded:marketing"}
-{"t": 1797905021, "c": "Pendo", "title": "Sr. IT Engineer", "why": "excluded:engineer"}
-{"t": 1797905021, "c": "LaunchDarkly", "title": "Recruiting Coordinator", "why": "excluded:recruit"}
-{"t": 1797905021, "c": "Okta", "title": "Lead Recruiting Coordinator", "why": "excluded:recruit"}
-{"t": 1797905021, "c": "Zocdoc", "title": "Staff Product Manager", "why": "excluded:staff"}
-{"t": 1797905021, "c": "Later", "title": "Principal Product Manager, AI & Brand Experience", "why": "excluded:principal"}
-{"t": 1797905021, "c": "Later", "title": "Principal Product Manager, AI & Brand Experience", "why": "excluded:principal"}
-{"t": 1797905021, "c": "Brex", "title": "Product Counsel, Spend Software", "why": "excluded:counsel"}
-{"t": 1797905021, "c": "Brex", "title": "Product Counsel, Spend Software", "why": "excluded:counsel"}
-{"t": 1797905021, "c": "Brex", "title": "Product Counsel, Spend Software", "why": "excluded:counsel"}
-{"t": 1797905021, "c": "Chime", "title": "Lending Product Manager", "why": "excluded:product manager"}
-{"t": 1797905021, "c": "Carta", "title": "Events Marketing Manager", "why": "excluded:marketing"}
-{"t": 1797905021, "c": "Constant Contact", "title": "Principal Product Manager - AI ", "why": "excluded:principal"}
-{"t": 1797905021, "c": "Algolia", "title": "Director, Content Marketing ", "why": "excluded:director"}
-{"t": 1797905021, "c": "Verkada", "title": "Hardware Engineer (Summer Co-Op 2027)", "why": "excluded:engineer"}
-{"t": 1797905021, "c": "Netradyne", "title": "Director of Corporate Finance", "why": "excluded:director"}
-{"t": 1797905021, "c": "Datadog", "title": "Director, Product Design - Application Observability", "why": "excluded:director"}
-{"t": 1797905021, "c": "Datadog", "title": "Manager 1, Technical Escalations Engineering - Mexico City", "why": "excluded:engineer"}
 {"t": 1797905021, "c": "Datadog", "title": "Technical Escalations Engineer 2 (Cloud Integrations) - Mexico City", "why": "excluded:engineer"}
 {"t": 1797905021, "c": "Elastic", "title": "Senior AI Platform Engineer, RevTech Engineering", "why": "excluded:engineer"}
 {"t": 1797905021, "c": "Elastic", "title": "Senior Product Manager (Product Operations and Analytics) - Security Solutions", "why": "excluded:product manager"}
@@ -430,3 +398,10 @@
 {"t": 1798133537, "c": "Coupa", "title": "Sr Software Engineer  (Ruby on Rails or Java 5+yrs exp)", "why": "excluded:engineer"}
 {"t": 1798133537, "c": "AutoLeap", "title": "Marketing Onboarding Manager", "why": "excluded:marketing"}
 {"t": 1798133537, "c": "Acumatica", "title": "QA Engineer", "why": "excluded:engineer"}
+{"t": 1798150199, "c": "Brex", "title": "Senior Product Marketing Manager", "why": "excluded:marketing"}
+{"t": 1798150199, "c": "Geotab", "title": "Senior AI-Native Software Developer", "why": "excluded:developer"}
+{"t": 1798150199, "c": "Geotab", "title": "Senior AI-Native Software Developer", "why": "excluded:developer"}
+{"t": 1798150199, "c": "GitLab", "title": "Senior Solutions Architect (West)", "why": "excluded:architect"}
+{"t": 1798150199, "c": "GitLab", "title": "Solutions Architect (SMB)", "why": "excluded:architect"}
+{"t": 1798150199, "c": "Via Elegante Assisted Living", "title": "Assistant Controller", "why": "excluded:controller"}
+{"t": 1798150199, "c": "Vendavo", "title": "Senior Sales Development Representative  - (Remote)", "why": "title too senior: senior"}
