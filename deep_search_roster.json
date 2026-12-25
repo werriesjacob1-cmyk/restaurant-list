@@ -353,6 +353,22 @@
     [
       "syteca",
       "syteca"
+    ],
+    [
+      "rhythmscience",
+      "rhythmscience"
+    ],
+    [
+      "cognizo",
+      "cognizo"
+    ],
+    [
+      "rechat-inc",
+      "rechat-inc"
+    ],
+    [
+      "framework",
+      "framework"
     ]
   ],
   "greenhouse": [
@@ -753,6 +769,10 @@
     [
       "azumuta",
       "azumuta"
+    ],
+    [
+      "qa",
+      "qa"
     ]
   ],
   "rippling": [
