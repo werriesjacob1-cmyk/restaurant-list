@@ -1,40 +1,3 @@
-{"t": 1797978689, "c": "Cision", "title": "SLED Account Director (Central)", "why": "excluded:director"}
-{"t": 1797978689, "c": "Cision", "title": "SLED Account Director (East)", "why": "excluded:director"}
-{"t": 1797978689, "c": "Gong.io", "title": "Vice President, Growth Marketing and Demand Generation", "why": "excluded:vice president"}
-{"t": 1797978689, "c": "ShipMonk", "title": "Recruiter", "why": "excluded:recruit"}
-{"t": 1797978689, "c": "Acquia", "title": "Director, Analyst Relations and Communications", "why": "excluded:director"}
-{"t": 1797978689, "c": "Salesloft", "title": "Senior Director, Commercial Account Management", "why": "excluded:director"}
-{"t": 1797978689, "c": "Verkada", "title": "Sales Recruiter, Mid-Market (NYC)", "why": "excluded:recruit"}
-{"t": 1797978689, "c": "Stripe", "title": "Contracts Manager, Commercial Legal ", "why": "excluded:legal"}
-{"t": 1797978689, "c": "Similarweb", "title": "Senior Corporate Counsel - Privacy & Compliance ", "why": "excluded:counsel"}
-{"t": 1797978689, "c": "Similarweb", "title": "Senior Corporate Counsel - Privacy & Compliance ", "why": "excluded:counsel"}
-{"t": 1797978689, "c": "Datadog", "title": "Senior Field Marketing Manager", "why": "excluded:marketing"}
-{"t": 1797978689, "c": "Ping Identity", "title": "Associate Sales Development Representative", "why": "location: USA - Austin, TX - Hybrid "}
-{"t": 1797978689, "c": "Cloudflare", "title": "Senior Customer Engineer, Named - Northeast", "why": "excluded:engineer"}
-{"t": 1797978689, "c": "Twilio", "title": "AV & Event Engineer", "why": "excluded:engineer"}
-{"t": 1797978689, "c": "nCino", "title": "Counsel - Privacy, Data, and AI", "why": "excluded:counsel"}
-{"t": 1797978689, "c": "Tebra", "title": "Senior Machine Learning Engineer", "why": "excluded:engineer"}
-{"t": 1797978689, "c": "Oscar", "title": "Senior Director, Lucie Strategy & Marketplace Growth", "why": "excluded:director"}
-{"t": 1797978689, "c": "At-Bay", "title": "\u00a0Sr. Security Operations Center (SOC) Team Lead, MDR", "why": "excluded:security"}
-{"t": 1797978689, "c": "GitLab", "title": "Regional Sales Director, Federal Civilian", "why": "excluded:director"}
-{"t": 1797978689, "c": "GitLab", "title": "Senior Automation Engineer, IT", "why": "excluded:engineer"}
-{"t": 1797978689, "c": "Fivetran", "title": "Marketing Engineer, Paid Media", "why": "excluded:engineer"}
-{"t": 1797978689, "c": "Fivetran", "title": "Marketing Engineer, Paid Media", "why": "excluded:engineer"}
-{"t": 1797978689, "c": "Fivetran", "title": "Marketing Engineer, Paid Media", "why": "excluded:engineer"}
-{"t": 1797978689, "c": "Fivetran", "title": "Marketing Engineer, Paid Media", "why": "excluded:engineer"}
-{"t": 1797978689, "c": "Fivetran", "title": "Marketing Engineer, Paid Media", "why": "excluded:engineer"}
-{"t": 1797978689, "c": "Clever", "title": "[Contract] Product Marketing Manager", "why": "excluded:marketing"}
-{"t": 1797978689, "c": "Clever", "title": "Director of International Markets", "why": "excluded:director"}
-{"t": 1797978689, "c": "Lyft", "title": "Senior Director, GM Trust & Safety", "why": "excluded:director"}
-{"t": 1797978689, "c": "GameChanger", "title": "Staff Security Engineer, Security Architecture", "why": "excluded:engineer"}
-{"t": 1797978689, "c": "Handshake", "title": "Principal Engineer, De-identification", "why": "excluded:engineer"}
-{"t": 1797978689, "c": "Handshake", "title": "Head of Supply Operations, Professionals", "why": "excluded:head of"}
-{"t": 1797978689, "c": "Drata", "title": "Staff AI Engineer", "why": "excluded:engineer"}
-{"t": 1797978689, "c": "Drata", "title": "Senior Product Manager", "why": "excluded:product manager"}
-{"t": 1797978689, "c": "MeridianLink", "title": "Software Engineer (L2)- Tazworks OBS", "why": "excluded:engineer"}
-{"t": 1797978689, "c": "Sardine", "title": "GRC Security Analyst ", "why": "excluded:security"}
-{"t": 1797978689, "c": "Snyk", "title": "Lead Sales Development Representative", "why": "location: United Kingdom - London Office"}
-{"t": 1797978689, "c": "Fetch Package", "title": "Director, Strategic Accounts", "why": "excluded:director"}
 {"t": 1797978689, "c": "Toptal", "title": "Senior Recruiter", "why": "excluded:recruit"}
 {"t": 1797978689, "c": "Lyra Health", "title": "Director, Corporate Strategy", "why": "excluded:director"}
 {"t": 1797978689, "c": "Quantum Health", "title": "Product Manager, Provider Cost & Quality", "why": "excluded:product manager"}
@@ -435,3 +398,8 @@
 {"t": 1798588427, "c": "Salesforce", "title": "Summer 2027 Intern - Product Management, Enterprise Security", "why": "excluded:intern"}
 {"t": 1798588427, "c": "Salesforce", "title": "Senior Forward Deployed Engineer", "why": "excluded:engineer"}
 {"t": 1798588427, "c": "Salesforce", "title": "Senior Manager, Sales Development", "why": "location: Ireland - Dublin"}
+{"t": 1798605093, "c": "Lyft", "title": "Data Scientist", "why": "excluded:data"}
+{"t": 1798605093, "c": "Lyft", "title": "Software Engineer", "why": "excluded:engineer"}
+{"t": 1798605093, "c": "Lyft", "title": "Software Engineer", "why": "excluded:engineer"}
+{"t": 1798605093, "c": "Lyft", "title": "Software Engineer", "why": "excluded:engineer"}
+{"t": 1798605093, "c": "Salesforce", "title": "Principal Solution Engineer", "why": "excluded:engineer"}
