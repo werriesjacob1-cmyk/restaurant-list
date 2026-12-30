@@ -1,8 +1,3 @@
-{"t": 1797978689, "c": "Toptal", "title": "Senior Recruiter", "why": "excluded:recruit"}
-{"t": 1797978689, "c": "Lyra Health", "title": "Director, Corporate Strategy", "why": "excluded:director"}
-{"t": 1797978689, "c": "Quantum Health", "title": "Product Manager, Provider Cost & Quality", "why": "excluded:product manager"}
-{"t": 1797978689, "c": "Salesforce", "title": "Senior/Principal Forward Deployed Engineer - Agentic Voice", "why": "excluded:engineer"}
-{"t": 1797978689, "c": "Salesforce", "title": "Software Engineering PMTS", "why": "excluded:engineer"}
 {"t": 1797978689, "c": "Salesforce", "title": "Industry Security Executive, Financial Services, Office of the CISO", "why": "excluded:security"}
 {"t": 1797978689, "c": "Salesforce", "title": "Industry Security Executive, Healthcare & Life Sciences, Office of the CISO", "why": "excluded:security"}
 {"t": 1797994273, "c": "Mercury", "title": "VP of Engineering - Platform", "why": "excluded:engineer"}
@@ -403,3 +398,54 @@
 {"t": 1798605093, "c": "Lyft", "title": "Software Engineer", "why": "excluded:engineer"}
 {"t": 1798605093, "c": "Lyft", "title": "Software Engineer", "why": "excluded:engineer"}
 {"t": 1798605093, "c": "Salesforce", "title": "Principal Solution Engineer", "why": "excluded:engineer"}
+{"t": 1798654563, "c": "Checkr", "title": "Director of Tax", "why": "excluded:director"}
+{"t": 1798654563, "c": "Courtyard", "title": "Fraud & Payments Analyst", "why": "excluded:payments"}
+{"t": 1798654563, "c": "Mitratech", "title": "Sales Development Representative, Legal Solutions", "why": "excluded:legal"}
+{"t": 1798654563, "c": "ZoomInfo", "title": "Senior Data Analyst", "why": "excluded:data"}
+{"t": 1798654563, "c": "Sumo Logic", "title": "Senior Solutions Engineer", "why": "excluded:engineer"}
+{"t": 1798654563, "c": "Thoropass", "title": "Accountant", "why": "excluded:accountant"}
+{"t": 1798654563, "c": "Guidde", "title": "Founding Enterprise Account Executive", "why": "location: New York, NY, US"}
+{"t": 1798654563, "c": "Connecteam", "title": "Sales Development Representative", "why": "location: London, England, United Kingdom"}
+{"t": 1798654563, "c": "Autotrader", "title": "Senior Digital Marketing Manager", "why": "excluded:marketing"}
+{"t": 1798654563, "c": "6sense", "title": "Vice President, Professional Services & Support", "why": "excluded:vice president"}
+{"t": 1798654563, "c": "Veracode", "title": "Senior Principal Channel Account Manager", "why": "excluded:principal"}
+{"t": 1798654563, "c": "Oscar", "title": "Pharmacy Intern", "why": "excluded:intern"}
+{"t": 1798654563, "c": "Forter", "title": "Decision Scientist", "why": "excluded:scientist"}
+{"t": 1798654563, "c": "At-Bay", "title": "Senior Data Product Manager", "why": "excluded:data"}
+{"t": 1798654563, "c": "Trace3", "title": "Network Operations Center (NOC) Engineer II", "why": "excluded:engineer"}
+{"t": 1798654563, "c": "Ashby", "title": "Commercial Counsel", "why": "excluded:counsel"}
+{"t": 1798654563, "c": "Paddle", "title": "Director of Risk Operations", "why": "excluded:director"}
+{"t": 1798654563, "c": "Socure", "title": "Growth Engineer", "why": "excluded:engineer"}
+{"t": 1798654563, "c": "Socure", "title": "Field Marketing Specialist", "why": "excluded:marketing"}
+{"t": 1798654563, "c": "Tekion", "title": "Senior Manager, Data Analyst", "why": "excluded:data"}
+{"t": 1798654563, "c": "Zip", "title": "Staff Software Engineer, Supplier", "why": "excluded:engineer"}
+{"t": 1798654563, "c": "Lyra Health", "title": "Affiliate Psychologist (In person counsellor) - Ahmedabad", "why": "excluded:counsel"}
+{"t": 1798654563, "c": "Lyra Health", "title": "Affiliate Psychologist (In person counsellor) - Anantapur", "why": "excluded:counsel"}
+{"t": 1798654563, "c": "Lyra Health", "title": "Affiliate Psychologist (In person counsellor) - Bhilai", "why": "excluded:counsel"}
+{"t": 1798654563, "c": "Lyra Health", "title": "Affiliate Psychologist (In person counsellor) - Bhubaneshwar", "why": "excluded:counsel"}
+{"t": 1798654563, "c": "Lyra Health", "title": "Affiliate Psychologist (In person counsellor) - Chhattarpur", "why": "excluded:counsel"}
+{"t": 1798654563, "c": "Lyra Health", "title": "Affiliate Psychologist (In person counsellor) - Davanagere", "why": "excluded:counsel"}
+{"t": 1798654563, "c": "Lyra Health", "title": "Affiliate Psychologist (In person counsellor) - Indore", "why": "excluded:counsel"}
+{"t": 1798654563, "c": "Lyra Health", "title": "Affiliate Psychologist (In person counsellor) - Jalandhar", "why": "excluded:counsel"}
+{"t": 1798654563, "c": "Lyra Health", "title": "Affiliate Psychologist (In person counsellor) - Jalna", "why": "excluded:counsel"}
+{"t": 1798654563, "c": "Lyra Health", "title": "Affiliate Psychologist (In person counsellor) - Jammu", "why": "excluded:counsel"}
+{"t": 1798654563, "c": "Lyra Health", "title": "Affiliate Psychologist (In person counsellor) - Jamnagar", "why": "excluded:counsel"}
+{"t": 1798654563, "c": "Lyra Health", "title": "Affiliate Psychologist (In person counsellor) - Kollam", "why": "excluded:counsel"}
+{"t": 1798654563, "c": "Lyra Health", "title": "Affiliate Psychologist (In person counsellor) - Murthal", "why": "excluded:counsel"}
+{"t": 1798654563, "c": "Lyra Health", "title": "Affiliate Psychologist (In person counsellor) - Mysore", "why": "excluded:counsel"}
+{"t": 1798654563, "c": "Lyra Health", "title": "Affiliate Psychologist (In person counsellor) - Nagpur", "why": "excluded:counsel"}
+{"t": 1798654563, "c": "Lyra Health", "title": "Affiliate Psychologist (In person counsellor) - Shivamogga", "why": "excluded:counsel"}
+{"t": 1798654563, "c": "Lyra Health", "title": "Affiliate Psychologist (In person counsellor) - Thiruvananthapuram", "why": "excluded:counsel"}
+{"t": 1798654563, "c": "Lyra Health", "title": "Affiliate Psychologist (In person counsellor) - Tiruchirappalli", "why": "excluded:counsel"}
+{"t": 1798654563, "c": "Lyra Health", "title": "Affiliate Psychologist (In person counsellor) - Udaipur", "why": "excluded:counsel"}
+{"t": 1798654563, "c": "Lyra Health", "title": "Affiliate Psychologist (In person counsellor) - Vadodara", "why": "excluded:counsel"}
+{"t": 1798654563, "c": "Lyra Health", "title": "Affiliate Psychologist (In person counsellor) - Vijayawada", "why": "excluded:counsel"}
+{"t": 1798654563, "c": "Lyra Health", "title": "Affiliate Psychologist (In person counsellor) - Visakhapatnam", "why": "excluded:counsel"}
+{"t": 1798654563, "c": "Salesforce", "title": "Senior Corporate Counsel, Corporate & Securities", "why": "excluded:counsel"}
+{"t": 1798654563, "c": "Salesforce", "title": "REWS Data Insights Manager", "why": "excluded:data"}
+{"t": 1798654563, "c": "Salesforce", "title": "Senior Algorithm Engineer, Optimization Engineering", "why": "excluded:engineer"}
+{"t": 1798654563, "c": "Salesforce", "title": "Qualified Senior Solution Engineer", "why": "excluded:engineer"}
+{"t": 1798654563, "c": "Salesforce", "title": "Data Engineering SMTS", "why": "excluded:engineer"}
+{"t": 1798654563, "c": "BDA", "title": "Business Development Executive - Disaster Restoration", "why": "location: Euless"}
+{"t": 1798654563, "c": "Rippling", "title": "Manager, Accountant Channel Sales (Central)", "why": "excluded:accountant"}
+{"t": 1798654563, "c": "1Password", "title": "Privilege Access Sales Specialist, Enterprise (Apono)", "why": "needs 10+ years"}
