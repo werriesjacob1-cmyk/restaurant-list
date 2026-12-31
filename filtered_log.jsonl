@@ -1,21 +1,3 @@
-{"t": 1798047811, "c": "Algolia", "title": "Senior Product Manager, Core Platform", "why": "excluded:product manager"}
-{"t": 1798047811, "c": "Algolia", "title": "Senior Product Manager, Core Platform", "why": "excluded:product manager"}
-{"t": 1798047811, "c": "Algolia", "title": "Solutions Architect", "why": "excluded:architect"}
-{"t": 1798047811, "c": "Autotrader", "title": "Data Scientist", "why": "excluded:data"}
-{"t": 1798047811, "c": "Autotrader", "title": "Senior Data Analyst", "why": "excluded:data"}
-{"t": 1798047811, "c": "Stripe", "title": "Marketing Operations, Events Program Manager", "why": "excluded:marketing"}
-{"t": 1798047811, "c": "Stripe", "title": "Staff Engineer, Network Primitives", "why": "excluded:engineer"}
-{"t": 1798047811, "c": "TripActions", "title": "Fraud Decision Scientist", "why": "excluded:scientist"}
-{"t": 1798047811, "c": "Elastic", "title": "Senior Solution Architect", "why": "excluded:architect"}
-{"t": 1798047811, "c": "Cloudflare", "title": "Marketing Manager - Japan", "why": "excluded:marketing"}
-{"t": 1798047811, "c": "Cloudflare", "title": "Public Relations Director, Cybersecurity & Threat Intel", "why": "excluded:director"}
-{"t": 1798047811, "c": "Cloudflare", "title": "Senior Customer Engineer, Enterprise - South Carolina", "why": "excluded:engineer"}
-{"t": 1798047811, "c": "nCino", "title": "Software Engineer", "why": "excluded:engineer"}
-{"t": 1798047811, "c": "GitLab", "title": "Engineering Manager, Trigger and Catalogue", "why": "excluded:engineer"}
-{"t": 1798047811, "c": "GitLab", "title": "Staff Backend Engineer (Go), Async", "why": "excluded:engineer"}
-{"t": 1798047811, "c": "Fivetran", "title": "Senior Systems Engineer", "why": "excluded:engineer"}
-{"t": 1798047811, "c": "Lyft", "title": "Data Scientist, Causal Inference - Lyft Go", "why": "excluded:data"}
-{"t": 1798047811, "c": "Lyft", "title": "Data Scientist, Causal Inference - Lyft Go", "why": "excluded:data"}
 {"t": 1798047811, "c": "BAYADA Home Health Care", "title": "Regional Director of Clinical Practice, Leadership and Support (SVP equivalent)", "why": "excluded:director"}
 {"t": 1798047811, "c": "GoDaddy", "title": "Sales Development Representative II", "why": "location: Bulgaria"}
 {"t": 1798047811, "c": "Notion", "title": "GTM Engineer, Marketing Systems", "why": "excluded:engineer"}
@@ -416,3 +398,5 @@
 {"t": 1798674333, "c": "Betr", "title": "Senior Payments & Fraud Associate", "why": "excluded:payments"}
 {"t": 1798674333, "c": "Salesforce", "title": "Software Engineering SMTS", "why": "excluded:engineer"}
 {"t": 1798674333, "c": "Rippling", "title": "Litigation and Disputes Counsel", "why": "excluded:counsel"}
+{"t": 1798689296, "c": "Alloy", "title": "Data Operations Specialist", "why": "excluded:data"}
+{"t": 1798689296, "c": "Salesforce", "title": "Sr. Infrastructure Engineer", "why": "excluded:engineer"}
