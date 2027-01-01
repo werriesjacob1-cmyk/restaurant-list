@@ -385,6 +385,30 @@
     [
       "framework",
       "framework"
+    ],
+    [
+      "xperteks",
+      "xperteks"
+    ],
+    [
+      "ltg",
+      "ltg"
+    ],
+    [
+      "bad-marketing",
+      "bad-marketing"
+    ],
+    [
+      "scientific-safety-alliance",
+      "scientific-safety-alliance"
+    ],
+    [
+      "localize",
+      "localize"
+    ],
+    [
+      "atlasprimary",
+      "atlasprimary"
     ]
   ],
   "greenhouse": [
@@ -675,6 +699,42 @@
     [
       "allgeier-inovar-gmbh",
       "allgeier-inovar-gmbh"
+    ],
+    [
+      "neptune-software",
+      "neptune-software"
+    ],
+    [
+      "personio",
+      "personio"
+    ],
+    [
+      "avow",
+      "avow"
+    ],
+    [
+      "sungrow-emea",
+      "sungrow-emea"
+    ],
+    [
+      "intigriti",
+      "intigriti"
+    ],
+    [
+      "cronofy",
+      "cronofy"
+    ],
+    [
+      "matrix42",
+      "matrix42"
+    ],
+    [
+      "meister",
+      "meister"
+    ],
+    [
+      "etops",
+      "etops"
     ]
   ],
   "recruitee": [
@@ -831,6 +891,46 @@
     [
       "venncareers",
       "venncareers"
+    ],
+    [
+      "vividly",
+      "vividly"
+    ],
+    [
+      "pdq",
+      "pdq"
+    ],
+    [
+      "gotab",
+      "gotab"
+    ],
+    [
+      "thriveglobal",
+      "thriveglobal"
+    ],
+    [
+      "lighthouseai-careers",
+      "lighthouseai-careers"
+    ],
+    [
+      "arcadiacareers",
+      "arcadiacareers"
+    ],
+    [
+      "portside",
+      "portside"
+    ],
+    [
+      "sdl",
+      "sdl"
+    ],
+    [
+      "routeware-careers",
+      "routeware-careers"
+    ],
+    [
+      "vendorpanel",
+      "vendorpanel"
     ]
   ]
 }
